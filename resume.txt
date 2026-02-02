@@ -1,0 +1,50 @@
+ATHARVA SABLE
+atharvasable1204@gmail.com | +91-9967607699
+Portfolio | GitHub | LinkedIn
+
+Full Stack Developer (MERN) | AWS Cloud & Data Engineering
+
+SUMMARY
+Full-stack developer with experience in MERN backend development, cloud engineering, and real-time systems. Skilled in building scalable APIs, deploying containerized applications, and managing AWS data workflows. Hands-on with Kubernetes, Docker, and modern frontend frameworks. Passionate about building secure, reliable, and user-centric applications.
+
+SKILLS
+Languages: JavaScript (Node.js), Python, HTML5, CSS
+Backend: Express.js, MongoDB, Docker, Nginx, Kubernetes, RESTful APIs, Microservices Architecture
+Frontend: React.js, Tailwind CSS
+Cloud: AWS (Redshift, S3, Glue, Lambda, EC2, RDS, Step Functions), Data Pipelines, ETL Workflows, Unit & Integration Testing, CI/CD pipelines
+Databases: MongoDB, MySQL, PostgreSQL
+Tools: Postman, Git
+
+WORK EXPERIENCE
+Technology Business Incubator @ SAKEC – Co-founder/Developer
+December 2024 – Present
+- Built a real-time Hospital Bed Management System that reduced manual tracking time by 40% and enabled instant updates.
+- Developed a scalable OPD Booking Portal handling 100+ daily appointments with greater booking accuracy.
+- Optimized backend APIs and module integration, enhancing system response time by 30–35% and reducing operational errors.
+
+PROJECTS
+Hospital ERP System (Technology Business Incubator @ SAKEC)
+- Built modules for patient management, scheduling, and billing, boosting operational automation by 50%+.
+- Developed real-time analytics dashboards used by multiple departments for faster decision making.
+- Refactored and modularized APIs, reducing code duplication and refining system maintainability by 40%.
+
+Restaurant Website
+- Created secure APIs handling 1,000+ peak-load requests with minimal latency.
+- Developed an admin panel that enhanced order and inventory workflow efficiency by 45%.
+- Implemented optimized MongoDB schema, reducing query time by 30–40%.
+
+AI-Integrated Personalized Chat Platform
+- Engineered a real-time chat system supporting 50+ concurrent users with WebSockets.
+- Implemented @ai command for AI-driven responses, boosting user engagement.
+- Designed an event-driven architecture that reduced server load and accelerated message delivery speed by 25%.
+
+CERTIFICATIONS
+- MERN Stack Development
+- AWS Tools Proficiency (Glue, Redshift, S3, Athena)
+- IBM AI Engineering (In Progress)
+
+EDUCATION
+B.Tech in Electronics & Computer Science
+Shah & Anchor Engineering College
+CGPA: 8/10 | Graduation: 2026
+Relevant Coursework: Data Engineering, Web Development
